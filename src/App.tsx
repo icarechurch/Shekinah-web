@@ -1,3 +1,5 @@
+import { LandingPage } from "./features/landing/LandingPage";
+
 export default function App() {
-  return <main>Shekinah</main>;
+  return <LandingPage />;
 }
