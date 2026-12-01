@@ -1,5 +1,4 @@
 export const githubUrl = "https://github.com/icarechurch/Shekinah";
-export const contributeUrl = `${githubUrl}/issues`;
 export const downloadUrl = `${githubUrl}/releases/latest`;
 
 export const features = [

@@ -1,5 +1,5 @@
 import { ArrowIcon, GithubIcon } from "../../../components/icons";
-import { contributeUrl, githubUrl } from "../content";
+import { githubUrl } from "../content";
 
 export function OpenSourceSection() {
   return (
@@ -18,8 +18,8 @@ export function OpenSourceSection() {
         Shekinah belongs in the open so the Church can build and steward it together.
       </p>
       <div className="open-source-actions">
-        <a className="button button-light" href={contributeUrl} target="_blank" rel="noreferrer">
-          Contribute on GitHub <ArrowIcon />
+        <a className="button button-light" href="/contributing">
+          How to contribute <ArrowIcon />
         </a>
         <a className="button button-ghost" href={githubUrl} target="_blank" rel="noreferrer">
           Visit the repository
