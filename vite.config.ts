@@ -6,8 +6,8 @@ import { defineConfig } from "vite";
 
 const port = Number(process.env.PORT ?? 8443);
 
-export default defineConfig({
-  plugins: [tanstackStart(), netlify(), tailwindcss(), react()],
+export default defineConfig(({ command }) => ({
+  plugins: [tanstackStart(), ...(command === "build" ? [netlify()] : []), tailwindcss(), react()],
   resolve: {
     tsconfigPaths: true,
   },
@@ -20,4 +20,4 @@ export default defineConfig({
     host: "0.0.0.0",
     port,
   },
-});
+}));

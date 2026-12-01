@@ -13,7 +13,7 @@ The app runs on port `8443` by default. Set `PORT` to use another port.
 
 ## Netlify
 
-The repository includes the official TanStack Start Netlify Vite plugin and `netlify.toml`. Connect the GitHub repository in Netlify; it will run `npm run build` and publish `dist/client` with Node.js 22.12 or newer.
+The repository includes the official TanStack Start Netlify Vite plugin and `netlify.toml`. Connect the GitHub repository in Netlify; it will run `npm run build` and publish `dist/client` with Node.js 22.12 or newer. The Netlify adapter is enabled during production builds; local development stays on the regular Vite server.
 
 ## Checks
 
