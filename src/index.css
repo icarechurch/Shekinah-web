@@ -643,6 +643,12 @@ main {
   border-bottom: 1px solid var(--line);
   padding: 130px 0;
 }
+.open-source-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
 .open-source-mark {
   width: 54px;
   height: 54px;

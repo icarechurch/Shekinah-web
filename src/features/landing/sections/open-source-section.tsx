@@ -1,5 +1,5 @@
 import { ArrowIcon, GithubIcon } from "../../../components/icons";
-import { githubUrl } from "../content";
+import { contributeUrl, githubUrl } from "../content";
 
 export function OpenSourceSection() {
   return (
@@ -17,9 +17,14 @@ export function OpenSourceSection() {
         Inspect the code, report an issue, suggest an improvement, or help shape what comes next.
         Shekinah belongs in the open so the Church can build and steward it together.
       </p>
-      <a className="button button-light" href={githubUrl} target="_blank" rel="noreferrer">
-        Visit the repository <ArrowIcon />
-      </a>
+      <div className="open-source-actions">
+        <a className="button button-light" href={contributeUrl} target="_blank" rel="noreferrer">
+          Contribute on GitHub <ArrowIcon />
+        </a>
+        <a className="button button-ghost" href={githubUrl} target="_blank" rel="noreferrer">
+          Visit the repository
+        </a>
+      </div>
     </section>
   );
 }
