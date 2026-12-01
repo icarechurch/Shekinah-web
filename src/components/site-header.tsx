@@ -35,9 +35,6 @@ export function SiteHeader() {
         <a href="/contributing" onClick={closeMenu}>
           Contribute
         </a>
-        <a href={githubUrl} target="_blank" rel="noreferrer" onClick={closeMenu}>
-          Docs
-        </a>
         <a
           className="nav-github"
           href={githubUrl}

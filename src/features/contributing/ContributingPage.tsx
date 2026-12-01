@@ -120,32 +120,6 @@ export function ContributingPage() {
               </a>
             </div>
 
-            <div className="contributing-setup-grid">
-              <article>
-                <span className="contributing-card-icon">01</span>
-                <h3>Know the project</h3>
-                <p>
-                  Start with the main repository README and the existing issue conversations. They
-                  contain the current setup instructions, supported platforms, and project context.
-                </p>
-              </article>
-              <article>
-                <span className="contributing-card-icon">02</span>
-                <h3>Set up locally</h3>
-                <p>
-                  Use the Windows UCRT64 setup and checked-in CMake presets described below. Keep
-                  your local setup reproducible so another contributor can follow your steps.
-                </p>
-              </article>
-              <article>
-                <span className="contributing-card-icon">03</span>
-                <h3>Start small</h3>
-                <p>
-                  A clear bug report, a tested fix, or a documentation improvement is a meaningful
-                  way to begin. You do not need to understand every part of Shekinah first.
-                </p>
-              </article>
-            </div>
           </section>
 
           <section className="contributing-section" id="stack">
