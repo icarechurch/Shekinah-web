@@ -1,5 +1,4 @@
-import { ArrowIcon } from "../../../components/icons";
-import { githubUrl, workflowSteps } from "../content";
+import { workflowSteps } from "../content";
 
 export function WorkflowSection() {
   return (
@@ -12,9 +11,6 @@ export function WorkflowSection() {
             Prepare every cue with care, then move through the service with the next slide always in
             sight—calm, clear, and ready to serve.
           </p>
-          <a href={githubUrl} target="_blank" rel="noreferrer">
-            Explore the project <ArrowIcon />
-          </a>
         </div>
         <div className="workflow-visual" aria-hidden="true">
           <div className="workflow-top">

@@ -22,11 +22,6 @@ export const features = [
     title: "Bring existing work with you",
     text: "Import assets, text, and presentation decks instead of rebuilding every resource from the beginning.",
   },
-  {
-    number: "05",
-    title: "Live control at a glance",
-    text: "See program status, move between cues, and reach clear or black controls quickly when the service calls for it.",
-  },
 ] as const;
 
 export const workflowSteps = [

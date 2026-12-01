@@ -11,10 +11,6 @@ export function FeaturesSection() {
           <br />
           not around the software.
         </h2>
-        <p>
-          Shekinah keeps complexity behind the scenes so volunteers can focus on worship, the Word,
-          and the people in the room.
-        </p>
       </div>
       <div className="feature-list">
         {features.map((feature) => (

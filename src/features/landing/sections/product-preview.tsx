@@ -22,10 +22,6 @@ export function ProductPreview() {
           />
         </div>
       </div>
-      <div className="stage-caption">
-        <span>One focused workspace</span>
-        <p>Plan the service, find the slide, control the room.</p>
-      </div>
     </section>
   );
 }

@@ -13,7 +13,7 @@ export function FinalCtaSection() {
         </h2>
       </div>
       <div className="final-action">
-        <p>Free forever. Open source. Created to serve the Church by I Care Center.</p>
+        <p>Created to serve the Church by I Care Center.</p>
         <a className="button button-primary" href={downloadUrl} target="_blank" rel="noreferrer">
           <DownloadIcon /> Download Shekinah
         </a>
