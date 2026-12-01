@@ -15,7 +15,7 @@ export function SiteFooter() {
           <GithubIcon />
           <span className="sr-only">GitHub</span>
         </a>
-        <a href="https://icarecenter.org" target="_blank" rel="noreferrer">
+        <a href="https://icarecenter.netlify.app" target="_blank" rel="noreferrer">
           I Care Center
         </a>
       </div>
