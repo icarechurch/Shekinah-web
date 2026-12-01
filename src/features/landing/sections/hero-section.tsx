@@ -24,12 +24,6 @@ export function HeroSection() {
           <GithubIcon /> View on GitHub
         </a>
       </div>
-      <div className="hardware-proof">
-        <span className="hardware-status" />
-        <strong>Intel Celeron + 4 GB RAM</strong>
-        <span>Runs smoothly on modest hardware</span>
-      </div>
-      <p className="platform-note">Created to serve, not to spend, and not to panic.</p>
     </section>
   );
 }

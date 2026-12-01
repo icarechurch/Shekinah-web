@@ -14,21 +14,16 @@ export const features = [
   },
   {
     number: "03",
-    title: "Built for real hardware",
-    text: "A focused desktop experience engineered to stay responsive on the modest computers churches already own.",
-  },
-  {
-    number: "04",
     title: "Your library, close at hand",
     text: "Keep songs, sermon decks, and media organized in a reusable library that makes weekly preparation faster.",
   },
   {
-    number: "05",
+    number: "04",
     title: "Bring existing work with you",
     text: "Import assets, text, and presentation decks instead of rebuilding every resource from the beginning.",
   },
   {
-    number: "06",
+    number: "05",
     title: "Live control at a glance",
     text: "See program status, move between cues, and reach clear or black controls quickly when the service calls for it.",
   },

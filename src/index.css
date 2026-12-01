@@ -197,27 +197,6 @@ main {
   justify-content: center;
   gap: 11px;
 }
-.hardware-proof {
-  width: fit-content;
-  margin: 26px auto 0;
-  padding: 11px 15px;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  border: 1px solid rgba(137, 178, 247, 0.25);
-  border-radius: 99px;
-  background: rgba(101, 146, 222, 0.08);
-  color: #c8cdd7;
-  font-size: 13px;
-}
-.hardware-proof strong {
-  color: #eef4ff;
-  font-weight: 600;
-}
-.hardware-proof > span:last-child {
-  padding-left: 10px;
-  border-left: 1px solid rgba(255, 255, 255, 0.16);
-}
 .hardware-status {
   width: 7px;
   height: 7px;
@@ -264,13 +243,6 @@ main {
 .button-ghost:hover {
   background: rgba(255, 255, 255, 0.08);
   border-color: rgba(255, 255, 255, 0.3);
-}
-.platform-note {
-  color: #9399a5;
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: 0.13em;
-  margin: 16px 0 0;
 }
 
 .product-stage {
@@ -824,19 +796,6 @@ main {
   }
   .hero-actions {
     flex-direction: column;
-  }
-  .hardware-proof {
-    width: 100%;
-    flex-wrap: wrap;
-    justify-content: center;
-    border-radius: 10px;
-    line-height: 1.5;
-  }
-  .hardware-proof > span:last-child {
-    width: 100%;
-    padding: 7px 0 0;
-    border-top: 1px solid rgba(255, 255, 255, 0.16);
-    border-left: 0;
   }
   .button {
     width: 100%;
