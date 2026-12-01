@@ -306,7 +306,8 @@ main {
   align-items: center;
   gap: 7px;
 }
-.window-title svg {
+.window-title svg,
+.window-title img {
   width: 18px;
   height: 18px;
 }
@@ -1013,7 +1014,7 @@ main {
   color: #a9caff;
   background: rgba(134, 175, 246, 0.08);
 }
-.contributing-signal-mark svg {
+.contributing-signal-mark img {
   width: 25px;
   height: 25px;
 }

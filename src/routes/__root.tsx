@@ -14,7 +14,10 @@ export const Route = createRootRoute({
           "Shekinah is a focused, open-source presentation tool built to serve the local church.",
       },
     ],
-    links: [{ rel: "icon", href: "/favicon.png" }],
+    links: [
+      { rel: "icon", href: "/favicon.ico", sizes: "any" },
+      { rel: "icon", type: "image/png", href: "/favicon.png" },
+    ],
   }),
   component: RootComponent,
 });

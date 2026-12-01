@@ -4,21 +4,7 @@ type IconProps = {
 
 export function Mark({ className = "" }: IconProps) {
   return (
-    <svg className={className} viewBox="0 0 40 40" fill="none" aria-hidden="true">
-      <path
-        d="M8 12.5h24M5.5 20h29M8 27.5h24"
-        stroke="currentColor"
-        strokeWidth="2.4"
-        strokeLinecap="round"
-      />
-      <path
-        d="M11 8.5 7.5 12.5 11 16.5M29 23.5l3.5 4-3.5 4"
-        stroke="currentColor"
-        strokeWidth="2.4"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    </svg>
+    <img className={className} src="/logo.png" alt="" aria-hidden="true" width={64} height={64} />
   );
 }
 
