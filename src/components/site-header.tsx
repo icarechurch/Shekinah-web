@@ -9,7 +9,7 @@ export function SiteHeader() {
 
   return (
     <nav className="nav shell" aria-label="Main navigation">
-      <a className="brand" href="#" aria-label="Shekinah home" onClick={closeMenu}>
+      <a className="brand" href="/" aria-label="Shekinah home" onClick={closeMenu}>
         <Mark className="brand-mark" />
         <span>Shekinah</span>
         <span className="brand-by">by I Care Center</span>
@@ -26,11 +26,14 @@ export function SiteHeader() {
         <span />
       </button>
       <div className={`nav-links ${menuOpen ? "nav-links-open" : ""}`} id="site-navigation">
-        <a href="#features" onClick={closeMenu}>
+        <a href="/#features" onClick={closeMenu}>
           Features
         </a>
-        <a href="#performance" onClick={closeMenu}>
+        <a href="/#performance" onClick={closeMenu}>
           Performance
+        </a>
+        <a href="/contributing" onClick={closeMenu}>
+          Contribute
         </a>
         <a href={githubUrl} target="_blank" rel="noreferrer" onClick={closeMenu}>
           Docs

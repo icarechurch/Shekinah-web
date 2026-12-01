@@ -486,25 +486,25 @@ ctest --test-dir build/windows-ucrt64-release --output-on-failure`}</code>
               </ul>
             </div>
           </section>
-
-          <section className="contributing-final" aria-labelledby="contributing-final-title">
-            <p className="section-kicker">Ready when you are</p>
-            <h2 id="contributing-final-title">Bring your questions, your craft, and your care.</h2>
-            <p>
-              Open an issue, join an existing conversation, or send a pull request when you have a
-              change ready. Every thoughtful contribution helps Shekinah serve the Church better.
-            </p>
-            <div className="contributing-final-actions">
-              <a className="button button-light" href={issuesUrl} target="_blank" rel="noreferrer">
-                Browse issues
-              </a>
-              <a className="text-link" href={pullRequestsUrl} target="_blank" rel="noreferrer">
-                View pull requests
-              </a>
-            </div>
-          </section>
         </div>
       </div>
+
+      <section className="contributing-final shell" aria-labelledby="contributing-final-title">
+        <p className="section-kicker">Ready when you are</p>
+        <h2 id="contributing-final-title">Bring your questions, your craft, and your care.</h2>
+        <p>
+          Open an issue, join an existing conversation, or send a pull request when you have a
+          change ready. Every thoughtful contribution helps Shekinah serve the Church better.
+        </p>
+        <div className="contributing-final-actions">
+          <a className="button button-light" href={issuesUrl} target="_blank" rel="noreferrer">
+            Browse issues
+          </a>
+          <a className="text-link" href={pullRequestsUrl} target="_blank" rel="noreferrer">
+            View pull requests
+          </a>
+        </div>
+      </section>
 
       <SiteFooter />
     </main>
